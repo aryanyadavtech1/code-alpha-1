@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Instrument Calculator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator" role="group" aria-label="Calculator">
+  <div class="top-row">
+    <span class="brand">MODEL&nbsp;7X</span>
+    <span class="power-led" aria-hidden="true"></span>
+  </div>
+
+  <div class="display">
+    <div class="history" id="history">&nbsp;</div>
+    <div class="current" id="current">0</div>
+  </div>
+
+  <div class="keys">
+    <button class="fn" data-action="clear">C</button>
+    <button class="fn" data-action="backspace">⌫</button>
+    <button class="fn" data-action="percent">%</button>
+    <button class="op" data-action="op" data-op="÷">÷</button>
+
+    <button class="num" data-action="digit" data-digit="7">7</button>
+    <button class="num" data-action="digit" data-digit="8">8</button>
+    <button class="num" data-action="digit" data-digit="9">9</button>
+    <button class="op" data-action="op" data-op="×">×</button>
+
+    <button class="num" data-action="digit" data-digit="4">4</button>
+    <button class="num" data-action="digit" data-digit="5">5</button>
+    <button class="num" data-action="digit" data-digit="6">6</button>
+    <button class="op" data-action="op" data-op="−">−</button>
+
+    <button class="num" data-action="digit" data-digit="1">1</button>
+    <button class="num" data-action="digit" data-digit="2">2</button>
+    <button class="num" data-action="digit" data-digit="3">3</button>
+    <button class="op" data-action="op" data-op="+">+</button>
+
+    <button class="num zero" data-action="digit" data-digit="0">0</button>
+    <button class="num" data-action="decimal">.</button>
+    <button class="eq" data-action="equals">=</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
